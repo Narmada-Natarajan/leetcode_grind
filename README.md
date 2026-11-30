@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/0209-minimum-size-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/0540-single-element-in-a-sorted-array) |
+| [0643-maximum-average-subarray-i](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/Narmada-Natarajan/leetcode_grind/tree/master/0643-maximum-average-subarray-i) |
 ## Prefix Sum
 |  |
 | ------- |
